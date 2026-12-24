@@ -5,7 +5,6 @@ public static class SignalCorrelator
     const double similarity_distance = 200d;
     public static string Find(string csvFilePath, string jsonFilePath)
     {
-        //var similarSignals = new Dictionary<(int, int), double>(); 
         var csvReadings = new CSVSignalParser().Parse(csvFilePath);
         var jsonReadings = new JSONSignalParser().Parse(jsonFilePath);
         var commonSignals = new Dictionary<int, int>();

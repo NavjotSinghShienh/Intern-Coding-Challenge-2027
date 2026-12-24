@@ -1,6 +1,6 @@
 ﻿if(args.Length != 0 && args.Length != 2)
 {
-    Console.WriteLine("Expected 0 or 2 file path arguments (<sensor1.csv> <sensor2.json>).");
+    Console.Error.WriteLine("Expected 0 or 2 file path arguments (<sensor1.csv> <sensor2.json>).");
     return 1;
 }
 
@@ -9,7 +9,7 @@ var jsonFilePath = args.Length == 2 ? args.FirstOrDefault(x=> Path.GetExtension(
 
 if(csvFilePath is null || jsonFilePath is null)
 {
-    Console.WriteLine("Expected one .csv file and one .json file.");
+    Console.Error.WriteLine("Expected one .csv file and one .json file.");
     return 1;
 }
 
