@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CommonSignalFinder.Tests/CommonSignalFinder.Tests.csproj" />
+  <Project Path="CommonSignalFinder/CommonSignalFinder.csproj" />
+</Solution>
